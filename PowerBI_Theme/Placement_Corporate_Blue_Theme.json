@@ -1,0 +1,274 @@
+{
+  "name": "Placement Corporate Blue",
+  "dataColors": [
+    "#1D4ED8",
+    "#0F766E",
+    "#F59E0B",
+    "#7C3AED",
+    "#0891B2",
+    "#DC2626",
+    "#64748B",
+    "#2DD4BF",
+    "#F97316",
+    "#4F46E5"
+  ],
+  "background": "#F3F6FB",
+  "foreground": "#0B1F3A",
+  "foregroundNeutralSecondary": "#5B6B84",
+  "foregroundNeutralTertiary": "#8091A8",
+  "backgroundLight": "#FFFFFF",
+  "backgroundNeutral": "#E8EEF7",
+  "tableAccent": "#1D4ED8",
+  "good": "#0F766E",
+  "neutral": "#F59E0B",
+  "bad": "#DC2626",
+  "textClasses": {
+    "callout": {
+      "fontSize": 32,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0B1F3A"
+    },
+    "title": {
+      "fontSize": 13,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0B1F3A"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0B1F3A"
+    },
+    "label": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI",
+      "color": "#5B6B84"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#DCE5F2"
+              }
+            },
+            "radius": 10,
+            "width": 1
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "padding": [
+          {
+            "left": 14,
+            "top": 12,
+            "right": 14,
+            "bottom": 12
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontSize": 13,
+            "titleWrap": true
+          }
+        ],
+        "subTitle": [
+          {
+            "show": false
+          }
+        ],
+        "legend": [
+          {
+            "show": true,
+            "position": "Bottom",
+            "showTitle": false
+          }
+        ],
+        "categoryAxis": [
+          {
+            "showAxisTitle": false,
+            "fontSize": 10,
+            "labelColor": {
+              "solid": {
+                "color": "#5B6B84"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#EDF1F7"
+              }
+            },
+            "gridlineStyle": "solid"
+          }
+        ],
+        "valueAxis": [
+          {
+            "showAxisTitle": false,
+            "fontSize": 10,
+            "labelColor": {
+              "solid": {
+                "color": "#5B6B84"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#EDF1F7"
+              }
+            },
+            "gridlineStyle": "solid"
+          }
+        ]
+      }
+    },
+    "cardVisual": {
+      "*": {
+        "title": [
+          {
+            "show": false
+          }
+        ],
+        "value": [
+          {
+            "fontSize": 32
+          }
+        ],
+        "label": [
+          {
+            "show": true,
+            "position": "aboveValue",
+            "fontSize": 11,
+            "fontColor": {
+              "solid": {
+                "color": "#5B6B84"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "donutChart": {
+      "*": {
+        "legend": [
+          {
+            "show": true,
+            "position": "RightCenter",
+            "showTitle": false,
+            "fontSize": 10
+          }
+        ],
+        "labels": [
+          {
+            "labelStyle": "Data value, percent of total",
+            "fontSize": 10
+          }
+        ],
+        "slices": [
+          {
+            "innerRadiusRatio": 62
+          }
+        ]
+      }
+    },
+    "clusteredBarChart": {
+      "*": {
+        "legend": [
+          {
+            "show": true,
+            "position": "Top",
+            "showTitle": false
+          }
+        ],
+        "labels": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "columnChart": {
+      "*": {
+        "legend": [
+          {
+            "show": true,
+            "position": "Top",
+            "showTitle": false
+          }
+        ],
+        "labels": [
+          {
+            "show": true,
+            "fontSize": 9
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "grid": [
+          {
+            "rowPadding": 6,
+            "gridHorizontal": true,
+            "gridHorizontalColor": {
+              "solid": {
+                "color": "#EDF1F7"
+              }
+            },
+            "outlineColor": {
+              "solid": {
+                "color": "#DCE5F2"
+              }
+            },
+            "outlineWeight": 1
+          }
+        ]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "listSlicer": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontSize": 12
+          }
+        ]
+      }
+    }
+  }
+}

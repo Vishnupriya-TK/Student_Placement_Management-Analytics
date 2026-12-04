@@ -1,0 +1,42 @@
+-- Student Placement Management & Analytics System
+-- Create/check each measure in Power BI: Modeling > New measure.
+-- Table and column names match the supplied Excel workbook.
+
+Total Students =
+COUNTROWS(Students)
+
+Total Applications =
+COUNTROWS(Applications)
+
+Selected Applications =
+CALCULATE(
+    COUNTROWS(Applications),
+    Applications[Status] = "Selected"
+)
+
+Selected Students =
+CALCULATE(
+    DISTINCTCOUNT(Applications[StudentID]),
+    Applications[Status] = "Selected"
+)
+
+Placement Percentage =
+DIVIDE([Selected Students], [Total Students], 0)
+
+Average Package =
+AVERAGE(Companies[Package_LPA])
+
+Highest Package =
+MAX(Companies[Package_LPA])
+
+Total Interview Records =
+COUNTROWS(Interviews)
+
+Cleared Interview Records =
+CALCULATE(
+    COUNTROWS(Interviews),
+    Interviews[Result] = "Cleared"
+)
+
+Interview Pass Rate =
+DIVIDE([Cleared Interview Records], [Total Interview Records], 0)
