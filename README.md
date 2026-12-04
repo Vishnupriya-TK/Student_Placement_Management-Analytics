@@ -31,7 +31,9 @@ cards, and chart/table cards. Page tabs are at the bottom of the report canvas.
 
 ### 1. Overview
 
-![Overview page](Screenshots/01-overview.png)
+<img width="1326" height="746" alt="01-overview" src="https://github.com/user-attachments/assets/b45f9015-61ef-404b-936d-d108d18c54f2" />
+
+
 
 Headline KPIs (30 students, 40.0% placement, 6.39 LPA average package, 8.50 LPA
 highest package), application status split, placement rate by department, top
@@ -39,7 +41,8 @@ recruiters, and applications vs selections by company.
 
 ### 2. Company Analysis
 
-![Company Analysis page](Screenshots/02-company-analysis.png)
+<img width="1326" height="746" alt="02-company-analysis" src="https://github.com/user-attachments/assets/fcf9164a-ec52-4fdf-a4a4-fd4c6ed17fcc" />
+
 
 Recruiter-level KPIs (60 applications, 12 selections, 8.50 LPA highest
 package), a company performance table with role, location, application,
@@ -47,7 +50,8 @@ selection, and package details, plus a company comparison chart.
 
 ### 3. Department Analysis
 
-![Department Analysis page](Screenshots/03-department-analysis.png)
+<img width="1326" height="746" alt="03-department-analysis" src="https://github.com/user-attachments/assets/3a39b708-8ad3-493f-9cac-5936b14339d2" />
+
 
 Department distribution (students by department), placement outcomes,
 a department performance table, and a placement-rate comparison across AIDS,
@@ -55,7 +59,8 @@ CIVIL, CSE, and ECE.
 
 ### 4. Interview Analysis
 
-![Interview Analysis page](Screenshots/04-interview-analysis.png)
+<img width="1326" height="746" alt="04-interview-analysis" src="https://github.com/user-attachments/assets/bfee5541-6a98-4642-ae57-6b73ce71f85a" />
+
 
 Interview funnel by round, result split, pass-rate KPIs (120 records, 43
 cleared, 35.8%), and a detailed interview records table.
